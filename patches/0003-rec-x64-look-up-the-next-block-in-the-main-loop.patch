@@ -1,4 +1,4 @@
-From 1f58cdb5eb0dc11dee92495a900a77b54ae0b77f Mon Sep 17 00:00:00 2001
+From 86b3ece4b8b1104609279c78f9ddeaeb01af5643 Mon Sep 17 00:00:00 2001
 From: =?UTF-8?q?John=20T=C3=B6rnblom?= <john.tornblom@gmail.com>
 Date: Fri, 6 Nov 2026 22:33:07 +0000
 Subject: [PATCH 3/5] rec-x64: look up the next block in the main loop

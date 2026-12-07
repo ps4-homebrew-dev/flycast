@@ -1,4 +1,4 @@
-From 20a454c75481ac7731fa494dff935e8cd5eed516 Mon Sep 17 00:00:00 2001
+From 8457cfde694b67ba7ca6a0beccff38e642744d2d Mon Sep 17 00:00:00 2001
 From: =?UTF-8?q?John=20T=C3=B6rnblom?= <john.tornblom@gmail.com>
 Date: Fri, 6 Nov 2026 23:16:49 +0000
 Subject: [PATCH 5/5] Keep the in-RAM savestate in memory without fmemopen()

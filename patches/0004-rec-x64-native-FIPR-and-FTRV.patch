@@ -1,4 +1,4 @@
-From 6b02bd1b310676742d4f21c53ee13f9db6b4d62c Mon Sep 17 00:00:00 2001
+From 69a7284cccb4b0359496cf67454362a58d5b1d71 Mon Sep 17 00:00:00 2001
 From: =?UTF-8?q?John=20T=C3=B6rnblom?= <john.tornblom@gmail.com>
 Date: Fri, 6 Nov 2026 22:33:08 +0000
 Subject: [PATCH 4/5] rec-x64: native FIPR and FTRV
